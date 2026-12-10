@@ -109,10 +109,6 @@ If you would like to know how the logic of this script works in detail, please c
 * STIX 2.1 specifications for objects: [STIX 2.1 docs](https://docs.oasis-open.org/cti/stix/v2.1/stix-v2.1.html)
 * [ArangoDB docs](https://www.arangodb.com/docs/stable/)
 
-## Support
-
-[Minimal support provided via the dogesec community](https://community.dogesec.com/).
-
 ## License
 
 [Apache 2.0](/LICENSE).
