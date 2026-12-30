@@ -30,7 +30,7 @@ packaging==25.0
     # via python-arango
 pyjwt==2.15.0
     # via python-arango
-python-arango==8.2.0 ; python_version >= "3.8"
+python-arango==8.3.4 ; python_version >= "3.8"
     # via
     #   arango_cti_processor (pyproject.toml)
     #   stix2arango
